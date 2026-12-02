@@ -1,6 +1,6 @@
 # Linambaran
 
-I'm a data science student who builds things for coursework and for fun, mostly algorithms, machine learning and small full-stack apps. A retired "doing-illustrations-as-a-hobby" as well, you can see a few of my works on Facebook which i'll put below. 
+A data science student who builds things for coursework and for fun, mostly algorithms, machine learning and small full-stack apps. A retired "doing-illustrations-as-a-hobby" as well, you can see a few of my works on Facebook which i'll put below. 
 
 ## Projects
 
