@@ -47,6 +47,6 @@ contributions  78 (last 12 months)
 
 ### `~ $ contact`
 
-<a href="https://github.com/linambaran">GitHub</a>
+<a href="https://www.facebook.com/linambaran.f">Facebook</a> · <a href="instagram.com/linnxmb">Instagram</a> · <a href="mailto.nambafq042@gmail.com">Email</a>
 
-<sub>Plain Terminal · every line is real data · made with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub>
+<sub>Linambaran Faradha Qisthas · 2026</sub>
