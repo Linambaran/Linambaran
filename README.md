@@ -47,7 +47,7 @@ contributions  78 (last 12 months)
 
 ### `~ $ contact`
 
-[![Facebook](https://img.shields.io/badge/Facebook-0866FF?style=flat&logo=facebook&logoColor=white)](https://facebook.com/linambaran.f) · 
+[![Facebook](https://img.shields.io/badge/Facebook-0866FF?style=flat&logo=facebook&logoColor=white)](https://facebook.com/linambaran.f) 
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white)](https://instagram.com/linnxmb)
 
 <sub>Linambaran Faradha Qisthas · 2026</sub>
